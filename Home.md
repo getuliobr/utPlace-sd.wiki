@@ -39,3 +39,12 @@ Projeto da disciplina de Sistemas Distribuidos.
 Com o docker aberto digite o comando
 	
 	docker compose up
+
+# Dependências
+
+## Python
+	- FastAPI
+	- websockets
+	- uvicorn
+	- numpy
+	- pymongo
