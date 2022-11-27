@@ -39,7 +39,3 @@ Projeto da disciplina de Sistemas Distribuidos.
 Com o docker aberto digite o comando
 	
 	docker compose up
-
-# Interfaces de serviço
-
-Todas as mensagens cliente servidor são em formato JSON.
