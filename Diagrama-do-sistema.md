@@ -1,6 +1,3 @@
-
-# Diagrama
-
 ![](https://github.com/getuliobr/utPlace-sd/blob/main/util/utPlace.jpg)
 
 ## Funcionamento
