@@ -34,3 +34,12 @@ Projeto da disciplina de Sistemas Distribuidos.
   <a href="https://redis.io/"><img align="center" alt="redis" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original-wordmark.svg"/><a>
 
 </div>
+
+# Como rodar
+Com o docker aberto digite o comando
+	
+	docker compose up
+
+# Interfaces de serviço
+
+Todas as mensagens cliente servidor são em formato JSON.
