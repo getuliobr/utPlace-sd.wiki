@@ -1,6 +1,4 @@
 
-# Interfaces de serviço
-
 Todas as mensagens cliente servidor são em formato JSON.
 
 ## Websocket
