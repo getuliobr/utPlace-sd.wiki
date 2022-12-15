@@ -35,10 +35,10 @@ Todas as mensagens cliente servidor são em formato JSON.
 	{
 		"success": boolean,
 		"tile": {
-            "x": int,
-            "y": int,
-            "color": string
-	    }
+			"x": int,
+            		"y": int,
+            		"color": string
+	    	}
 	}
 	```
   	Caso o usuário consiga modificar um pixel o campo *__success__* vai ser *True*, caso constrario *False*, neste caso o campo error vai explicar o que esta de errado.
