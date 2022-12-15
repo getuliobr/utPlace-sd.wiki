@@ -34,8 +34,11 @@ Todas as mensagens cliente servidor são em formato JSON.
 	```py
 	{
 		"success": boolean,
-		"cooldown": float,
-		"error": string
+		"tile": {
+            "x": int,
+            "y": int,
+            "color": string
+	    }
 	}
 	```
   	Caso o usuário consiga modificar um pixel o campo *__success__* vai ser *True*, caso constrario *False*, neste caso o campo error vai explicar o que esta de errado.
@@ -49,12 +52,14 @@ Todas as mensagens cliente servidor são em formato JSON.
     ### *Response*
     >É retornado uma imagem com o estado atual do quadro como json.
     ```py
-		"place": {
-			{ "x": integer, "y": integer, "color": hexadecimal},
-			{ "x": integer, "y": integer, "color": hexadecimal},
-			{ "x": integer, "y": integer, "color": hexadecimal},
-			...
-		}
+		{
+            "place": [
+                { "x": integer, "y": integer, "color": hexadecimal},
+                { "x": integer, "y": integer, "color": hexadecimal},
+                { "x": integer, "y": integer, "color": hexadecimal},
+                ...
+            ]
+        }
     ```
 
 
@@ -64,5 +69,8 @@ Todas as mensagens cliente servidor são em formato JSON.
 	### *Responde*
 	>É retornado o tempo de espera do usuário em segundos.
 	```py
-		"waitingForSeconds": integer
+		{
+            "ip": string,
+            "waitingForSeconds": integer
+        }
 	```
