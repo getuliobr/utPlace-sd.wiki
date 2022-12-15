@@ -36,8 +36,8 @@ Todas as mensagens cliente servidor são em formato JSON.
 		"success": boolean,
 		"tile": {
 			"x": int,
-            		"y": int,
-            		"color": string
+            	"y": int,
+            	"color": string
 	    	}
 	}
 	```
@@ -52,14 +52,14 @@ Todas as mensagens cliente servidor são em formato JSON.
     ### *Response*
     >É retornado uma imagem com o estado atual do quadro como json.
     ```py
-		{
-            "place": [
+	{
+		"place": [
                 { "x": integer, "y": integer, "color": hexadecimal},
                 { "x": integer, "y": integer, "color": hexadecimal},
                 { "x": integer, "y": integer, "color": hexadecimal},
                 ...
             ]
-        }
+	}
     ```
 
 
@@ -69,8 +69,8 @@ Todas as mensagens cliente servidor são em formato JSON.
 	### *Responde*
 	>É retornado o tempo de espera do usuário em segundos.
 	```py
-		{
-            "ip": string,
-            "waitingForSeconds": integer
-        }
+	{
+		"ip": string,
+		"waitingForSeconds": integer
+	}
 	```
